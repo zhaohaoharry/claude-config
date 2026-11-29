@@ -6,10 +6,12 @@
 - [Final rerun done with no-label-drop COVID rule](project_final_rerun_covid_rule.md) — defaults none + quality W; facility data and bootstrap still open
 - [No defensive writing](feedback_no_defensive_writing.md) — cut caveats and quirks that only answer an all-knowing critic
 - [No unreported numbers in text](feedback_no_unreported_numbers.md) — every cited number sits in a table; robustness gets its own paragraph after the result
-- [Short paragraphs by key meaning](feedback_short_paragraphs.md) — split long paragraphs at topic boundaries; one \paragraph head each
+- [Short paragraphs by key meaning](feedback_short_paragraphs.md) — split at topic boundaries; under ~150 words, never over 200, all papers (Personal guide 2.0)
 - [Draft edit workflow](project_travel_sync.md) — user pastes sentences + comments in one prompt, or points to an annotated PDF (read_pdf_notes.py); sync_travel.py to AI_share/Working Drafts after compile
 - [Platform name hidden](project_platform_anonymized.md) — never name Haodf in the paper; "a large online consultation platform in China" / "the platform"
 - [No migrants in this paper](project_scope_no_migrants.md) — offline = official cross-border visits; migrant/return-home care is a separate future project
 - [Province / prefecture / county, not city](feedback_admin_levels.md) — name admin levels explicitly; user won't read reports, answer in chat
 - [Read sources before citing](feedback_read_sources_before_citing.md) — never describe a paper/policy from memory; PDF in literature/, read in full first
 - [Open PDFs in VS Code](feedback_open_pdf_in_vscode.md) — show answer PDFs in the VS Code preview, not an external viewer
+- [Reference review reminders](project_reference_review_reminders.md) — McCallum 1995 has no PDF, kept cited; raise at reference review
+- [Section separation](feedback_section_separation.md) — background = institutions only; model never justified by data; data talk in Data/estimation

@@ -74,3 +74,5 @@
 - [CPP: test on 1,000 products first](feedback_cpp_test_on_1000_first.md) — any estimation change is tested on the 1,000-product sample before the all-products run; the paper reports all-products only
 - [CPP guarded build](feedback_cpp_guarded_build.md) — rebuild only with program/python/build_manuscript_v3.sh; it stops on broken sentences or shifted numbers in the tracked copy
 - [Keep source data unless clear fix](feedback_keep_source_data_unless_clear_fix.md) — source records stay as reported unless documented wrong AND exactly fixable; no bounding runs for unfixable flags
+- [Replicate first, discuss design](feedback_replicate_first_discuss_design.md) — on revisions: replicate paper's tables in its own window, reconcile, then propose design changes before running them
+- [No JCP; verified sources only](feedback_no_jclepro.md) — never read/cite Journal of Cleaner Production; drop papers without a checkable record
