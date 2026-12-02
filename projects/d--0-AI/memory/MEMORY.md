@@ -76,3 +76,5 @@
 - [Keep source data unless clear fix](feedback_keep_source_data_unless_clear_fix.md) — source records stay as reported unless documented wrong AND exactly fixable; no bounding runs for unfixable flags
 - [Replicate first, discuss design](feedback_replicate_first_discuss_design.md) — on revisions: replicate paper's tables in its own window, reconcile, then propose design changes before running them
 - [No JCP; verified sources only](feedback_no_jclepro.md) — never read/cite Journal of Cleaner Production; drop papers without a checkable record
+- [No static/post-mean rows](feedback_no_static_or_postmean_rows.md) — DiD tables and prose report the regression coefficient only, labeled as in the main table; never "static coefficient" or "mean after adoption"
+- [No p-values in prose](feedback_no_p_values_in_prose.md) — manuscripts say "significant at the 5 percent level" or "not statistically significant", never "(p = 0.02)"
