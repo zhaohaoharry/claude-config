@@ -78,3 +78,5 @@
 - [No JCP; verified sources only](feedback_no_jclepro.md) — never read/cite Journal of Cleaner Production; drop papers without a checkable record
 - [No static/post-mean rows](feedback_no_static_or_postmean_rows.md) — DiD tables and prose report the regression coefficient only, labeled as in the main table; never "static coefficient" or "mean after adoption"
 - [No p-values in prose](feedback_no_p_values_in_prose.md) — manuscripts say "significant at the 5 percent level" or "not statistically significant", never "(p = 0.02)"
+- [Why-question is not a change request](feedback_why_question_is_not_a_change_request.md) — asked why an edit was made: answer only, no revert; never drop/add table rows unasked
+- [CPP: open the tracked view](feedback_cpp_open_tracked_view.md) — after a build open manuscript_vJDE_tracked_over_coauthor.pdf, not the clean PDF
