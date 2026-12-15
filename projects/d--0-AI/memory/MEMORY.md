@@ -79,6 +79,7 @@
 - [No static/post-mean rows](feedback_no_static_or_postmean_rows.md) — DiD tables and prose report the regression coefficient only, labeled as in the main table; never "static coefficient" or "mean after adoption"
 - [No p-values in prose](feedback_no_p_values_in_prose.md) — manuscripts say "significant at the 5 percent level" or "not statistically significant", never "(p = 0.02)"
 - [Why-question is not a change request](feedback_why_question_is_not_a_change_request.md) — asked why an edit was made: answer only, no revert; never drop/add table rows unasked
-- [CPP: open the tracked view](feedback_cpp_open_tracked_view.md) — two files since 2026-12-14: manuscript_JDE (clean) and manuscript_JDE_tracking (changes vs base_2026-12-14); open the tracking PDF after a build
+- [CPP: open the tracked view](feedback_cpp_open_tracked_view.md) — only manuscript_JDE and manuscript_JDE_tracking in latex/ and AI_share; "clean" = drop deletions so far, keep colored adds (build_jde_all.sh clean)
 - [No tracking while drafting](feedback_no_tracking_in_drafting.md) — new drafts in plain black; track changes only at the editing stage
 - [Firm matching accuracy](feedback_firm_matching_accuracy.md) — exact rules settle links; fuzzy scores only propose, Claude reviews; outlier changes re-open links (China Firm Panel Build)
+- [We only for our actions](feedback_we_only_for_our_actions.md) — no runs of paragraphs opening with "We"; describe data and objects directly, "we" only for what the authors do
