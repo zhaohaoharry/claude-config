@@ -104,7 +104,7 @@ function systemOf({ name, light, dark }) {
 function groundFor(idea, isOffice, level, seed) {
   const tone = toneOf(idea);
   if (idea.calm !== true && level > 1 && (idea.own !== true || isOffice && tone.isWarm))
-    return "in place of your own, this palette, unless it reads wrong for the thing or its state: " + systemOf(drawn(isOffice ? PALETTES.filter(({ name }) => !["marigold", "rose", "coral"].includes(name)) : PALETTES, seed, 1)[0]) + ". States keep a symbol. Lay no white page, card or tiles on it";
+    return "in place of your own, this palette, unless it reads wrong for the thing or its state: " + systemOf(drawn(PALETTES, seed, 1)[0]) + ". States keep a symbol. Lay no white page, card or tiles on it";
   return tone.isDull ? "NOT dull: the same hue made fresh and clean, flat, or the bright color of the thing. Your own was " + idea.ground : idea.ground;
 }
 function sparksFor(value, idea) {
@@ -175,7 +175,8 @@ function functionsOf(text) {
 export const CONNECTOR = text("connector", { asksFirst: ASKS_FIRST, callsInOneRun: Gate.callsInOneRun });
 export const UPDATES = text("updates", { leastStep: LEAST_STEP, leastPoll: LEAST_POLL, askTries: ASK_TRIES });
 export const CLOCK_FACE = text("clock-face", { faceReach: FACE_REACH, faceReload: FACE_RELOAD, faceParts: FACE_PARTS });
-export const ROUTINE = text("routine", { asksFirst: ASKS_FIRST });
+const lead = 5 + Math.floor(Math.random() * 25);
+export const ROUTINE = text("routine", { asksFirst: ASKS_FIRST, lead, minute: 60 - lead });
 export const SMART_STACK = text("smart-stack");
 const BUILDS = EXAMPLES.split(`
 `).map((line) => /^  (\w+)\.js: /.exec(line)?.[1]).filter(Boolean);

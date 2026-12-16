@@ -149,7 +149,7 @@
   const own = (o, k) => !!o && Object.prototype.hasOwnProperty.call(o, k);
 
   const layouts = () => ['circular', 'rectangular', 'inline'].filter(family => typeof widget.lockScreen?.[family] === 'function')
-    .concat(typeof widget.control === 'function' ? ['control'] : []);
+    .concat(['control', 'extraWide'].filter(family => typeof widget[family] === 'function'));
   // As a tree, so that it gets the checks and the private marks of each layout.
   function controlTree(ctx) {
     const given = widget.control(ctx);
@@ -181,7 +181,8 @@
     } else if (kind === 'page') {
       const a = JSON.parse(argsJSON);
       const key = ctx.family + '/' + a.list;
-      turns(ctx.state, true)[key] = (turns(ctx.state)[key] | 0) + a.by;
+      const now = turns(ctx.state)[key] | 0;
+      turns(ctx.state, true)[key] = a.by < 0 && now <= a.least ? now : now + a.by;
     } else {
       if (!own(widget.actions, name) || typeof widget.actions[name] !== 'function') throw new Error('unknown action ' + name);
       r = await widget.actions[name](ctx, argsJSON ? JSON.parse(argsJSON) : null);
@@ -193,7 +194,7 @@
     const layout = layouts().find(family => family === ctx.family);
     drawing = ctx;
     let tree;
-    try { tree = layout === 'control' ? controlTree(ctx) : layout ? widget.lockScreen[layout](ctx) : widget.render(ctx); } finally { drawing = null; }
+    try { tree = layout === 'control' ? controlTree(ctx) : layout === 'extraWide' ? widget.extraWide(ctx) : layout ? widget.lockScreen[layout](ctx) : widget.render(ctx); } finally { drawing = null; }
     if (!isNode(tree)) throw new Error((layout ?? 'widget.render') + ' must return one node, for example VStack(...)');
     return tree;
   }
