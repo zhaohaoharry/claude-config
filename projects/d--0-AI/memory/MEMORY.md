@@ -83,3 +83,4 @@
 - [No tracking while drafting](feedback_no_tracking_in_drafting.md) — new drafts in plain black; track changes only at the editing stage
 - [Firm matching accuracy](feedback_firm_matching_accuracy.md) — exact rules settle links; fuzzy scores only propose, Claude reviews; outlier changes re-open links (China Firm Panel Build)
 - [We only for our actions](feedback_we_only_for_our_actions.md) — no runs of paragraphs opening with "We"; describe data and objects directly, "we" only for what the authors do
+- [Cheap models for bulk review](feedback_cheap_models_for_review.md) — rules first, then Haiku after a pilot; never the top model for simple same-firm judging; state scale before launching
