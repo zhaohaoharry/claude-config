@@ -1,1 +1,2 @@
 - [No big Dropbox downloads](no-big-dropbox-downloads.md) — use local data in D:\0. Research Data first; ask before any large download
+- [Use unified firm match](use-unified-firm-match.md) — firm analysis uses China Firm Panel Build output; no new matching

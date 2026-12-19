@@ -81,6 +81,7 @@
 - [Why-question is not a change request](feedback_why_question_is_not_a_change_request.md) — asked why an edit was made: answer only, no revert; never drop/add table rows unasked
 - [CPP: open the tracked view](feedback_cpp_open_tracked_view.md) — only manuscript_JDE and manuscript_JDE_tracking in latex/ and AI_share; "clean" = drop deletions so far, keep colored adds (build_jde_all.sh clean)
 - [No tracking while drafting](feedback_no_tracking_in_drafting.md) — new drafts in plain black; track changes only at the editing stage
-- [Firm matching accuracy](feedback_firm_matching_accuracy.md) — exact rules settle links; fuzzy scores only propose, Claude reviews; outlier changes re-open links (China Firm Panel Build)
+- [Firm matching accuracy](feedback_firm_matching_accuracy.md) — name first, then same plant, code last; fuzzy only proposes; release v2026-12-17 canonical, updates use same rules (China Firm Panel Build)
 - [We only for our actions](feedback_we_only_for_our_actions.md) — no runs of paragraphs opening with "We"; describe data and objects directly, "we" only for what the authors do
 - [Cheap models for bulk review](feedback_cheap_models_for_review.md) — rules first, then Haiku after a pilot; never the top model for simple same-firm judging; state scale before launching
+- [Floats next to first reference](feedback_float_next_to_first_reference.md) — every table/figure right after the paragraph first citing it, pinned [H]; tools/float_placement.py (all papers)

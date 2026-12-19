@@ -12,4 +12,6 @@ In firm-level record linkage (cross-year panels and cross-dataset matches), only
 
 **Why:** the user's goal is very accurate matching that many projects reuse; loose fuzzy thresholds created false matches in their old TradeAndEmission code.
 
+**Name first (user's rule, 2026-12-17):** across datasets, a record whose name belongs to an ASIF firm that year is linked to that firm and no other; a matched plant keeps that firm in its other years; codes and phones only decide records left over, and a shared code never overrides the name. Customs links by phone also need the same trade name. Release v2026-12-17 is canonical for all projects; updated data are rebuilt with the same rules (build README.md, PIPELINE.md).
+
 **How to apply:** store rule, score, review verdict and flags on every link; build lives in `D:\0. Research Data\1. Firm\China Firm Panel Build\` (see docs/PLAN.md). Related: [[research_data_repository]].
