@@ -7,6 +7,7 @@ import { Rounds } from "./rounds.mjs";
 import { KEEP_OFFER, KEEP_QUESTION, ending, keysProblem, parseUpdates, routineArgs } from "./updates.mjs";
 import { findIcons } from "./icons.mjs";
 import { CLOCK_FACE, CONNECTOR, ICONS, ROUTINE, SMART_STACK, UPDATES, lookText, pickDirection, startFor } from "./look.mjs";
+import * as painted from "./painted.mjs";
 import { printOf } from "./review.mjs";
 import { version } from "./stamp.mjs";
 import { removePage, withoutVerdict, writePage } from "./cli-page.mjs";
@@ -27,7 +28,8 @@ const FLAGS = [
   "--routine",
   "--screen",
   "--updates",
-  "--version"
+  "--version",
+  ...painted.HARNESS ? ["--dice", "--study"] : []
 ];
 const WITH_VALUE = ["--ios", "--keep", "--routine", "--screen"];
 export async function main(argv) {
@@ -65,10 +67,17 @@ export async function main(argv) {
     console.log(version());
     return 0;
   }
+  if (argv.includes("--dice")) {
+    console.log(painted.dice(argv.length - argv.indexOf("--dice") - 1));
+    return 0;
+  }
+  if (argv.includes("--study"))
+    return painted.drawStudy(folder);
   if (argv.includes("--look"))
     return pickLook(folder);
   let files;
   try {
+    painted.joinArt?.(folder);
     if (argv.includes("--back") && !takeBack(folder))
       return 1;
     if (!["--no-rounds", "--page", "--phone", "--routine"].some((flag) => argv.includes(flag)))
@@ -134,15 +143,17 @@ function takeBack(folder) {
       fs.rmSync(path.join(folder, name), { force: true });
   return true;
 }
+const LIVE_CLOCK_HARNESS = "1.3";
 function writeHarness(folder) {
   const file = path.join(folder, "widget.json"), text = fs.readFileSync(file, "utf8"), value = JSON.parse(text);
   if (!isObject(value))
     return;
-  const parts = (version) => /^(\d+)\.(\d+)$/.exec(version)?.slice(1).map(Number), [major, minor] = typeof value.harness === "string" && parts(value.harness) || [0, 0], [pinnedMajor, pinnedMinor] = parts(HARNESS);
-  if (major > pinnedMajor || major === pinnedMajor && minor >= pinnedMinor)
+  const parts = (version) => /^(\d+)\.(\d+)$/.exec(version)?.slice(1).map(Number), [major, minor] = typeof value.harness === "string" && parts(value.harness) || [0, 0], isOlder = ([a, b], [c, d]) => a < c || a === c && b < d, code = path.join(folder, "widget.js"), isPainted = fs.existsSync(code) && painted.isPainted(fs.readFileSync(code, "utf8")), hasLiveClock = fs.existsSync(code) && /\bliveClock["'\]]*\s*[:,}=]/.test(fs.readFileSync(code, "utf8")), harness = hasLiveClock && isOlder(parts(HARNESS), parts(LIVE_CLOCK_HARNESS)) ? LIVE_CLOCK_HARNESS : HARNESS;
+  const wanted = isPainted ? painted.HARNESS : harness, isLowered = value.harness === painted.HARNESS && value.harness !== wanted;
+  if (!isLowered && !isOlder([major, minor], parts(wanted)))
     return;
   const isPlain = !("harness" in value) && Object.keys(value).length > 0;
-  fs.writeFileSync(file, isPlain ? text.replace("{", '{"harness": "' + HARNESS + '", ') : JSON.stringify({ ...value, harness: HARNESS }, null, 1) + `
+  fs.writeFileSync(file, isPlain ? text.replace("{", '{"harness": "' + wanted + '", ') : JSON.stringify({ ...value, harness: wanted }, null, 1) + `
 `);
 }
 function dropTask(folder) {
@@ -168,6 +179,8 @@ function readFiles(folder) {
     delete input.look.verdict;
   const needsCut = withoutVerdict(raw["widget.json"]) !== undefined;
   input.code = raw["widget.js"] = read("widget.js");
+  if (painted.isPainted(input.code))
+    input.code = painted.withParts(input.code);
   if (fs.existsSync(path.join(folder, "task.txt")))
     raw["task.txt"] = read("task.txt");
   let replies;
