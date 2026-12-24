@@ -85,3 +85,4 @@
 - [We only for our actions](feedback_we_only_for_our_actions.md) — no runs of paragraphs opening with "We"; describe data and objects directly, "we" only for what the authors do
 - [Cheap models for bulk review](feedback_cheap_models_for_review.md) — rules first, then Haiku after a pilot; never the top model for simple same-firm judging; state scale before launching
 - [Floats next to first reference](feedback_float_next_to_first_reference.md) — every table/figure right after the paragraph first citing it, pinned [H]; tools/float_placement.py (all papers)
+- [Audit data before analysis](feedback_audit_data_before_analysis.md) — check files, units, totals, coverage and outliers before any estimation; loaders must stop on a silently missing group or year

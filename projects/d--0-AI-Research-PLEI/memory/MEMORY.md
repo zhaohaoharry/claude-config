@@ -1,2 +1,5 @@
 - [No big Dropbox downloads](no-big-dropbox-downloads.md) — use local data in D:\0. Research Data first; ask before any large download
 - [Use unified firm match](use-unified-firm-match.md) — firm analysis uses China Firm Panel Build output; no new matching
+- [Rewrite with Sonnet and combine](rewrite-with-sonnet-and-combine.md) — each prose rewrite: my version + Sonnet version, compare, suggest combined edit
+- [Simpler expression](simpler-expression.md) — always the shortest exact wording in paper prose
+- [No "X, not Y" clarifications](no-x-not-y-clarifications.md) — fix the wording itself; no sentences answering unasked objections
