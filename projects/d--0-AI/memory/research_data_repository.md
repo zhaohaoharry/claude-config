@@ -22,3 +22,6 @@ All shared raw research datasets live in **`D:\0. Research Data\`** (~137 GB), r
 **Canonical raw datasets (added 2026-06-18, COPIED from `E:\Dropbox (Chapman)\1. Research Projects\TradeAndEmission` — originals left there, it's an active JEEM R&R):** ASIE (中国工业企业数据库, raw `.mdb`, 2000–2013) + Customs transaction DB (2000–2013) → `1. Firm`; CESD (China Environmental Statistics Database, firm pollution, 1998–2013, raw + integrated) → `3. Environment & Climate`. ~59 GB.
 
 **Known follow-ups:** likely a duplicate data tree on `C:\…\Dropbox_Chapman\1. Research Projects\0. Research Data\` (stale absolute paths in `1. Firm\PLEI_US` `.do` files point there) — a probable space culprit, not yet addressed. Overlapping vendor bundles flagged in the catalogue's "Known overlaps" section for pruning.
+
+**Drive E (user's rule, 2026-12-24):** `E:\0. Research Data\` (external disk) has the same 13 category folders as D but holds different data, because the user does not want everything on D. One copy only, on one drive. The single index for both is `D:\0. Research Data\DATA_CATALOGUE.md`, section "Also on drive E".
+**How to apply:** check that section before saying a dataset is missing; put new data in the same-numbered category on whichever drive has room, and add its row.

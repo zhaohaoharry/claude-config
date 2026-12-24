@@ -10,7 +10,7 @@
 - [Copy repo to latex/ on setup](feedback_project_setup_copy_to_latex.md) — Always copy all repo files into latex/ when setting up a project from GitHub
 - [sandbox/ under program/](feedback_sandbox_under_program.md) — Experimental code in program/sandbox/, not top-level
 - [Follow template strictly](feedback_follow_template_strictly.md) — Always use exact Research Project Template structure, no improvising
-- [Research Data Repository](research_data_repository.md) — D:\0. Research Data reorganized into 13 categories (2026-06-18); read DATA_CATALOGUE.md before finding data, reference in place
+- [Research Data Repository](research_data_repository.md) — D:\0. Research Data reorganized into 13 categories (2026-06-18); read DATA_CATALOGUE.md before finding data, reference in place; E: (external) mirrors the 13 folders with different data, same catalogue
 - [Claude Config Sync Repo](claude_config_sync_repo.md) — Private GitHub repo (zhaohaoharry/claude-config) mirrors ~/.claude config; git repo lives at ~/.claude with allowlist .gitignore; how to update and set up new machine
 - [Cumulative Sentences and Verb Energy](feedback_cumulative_sentences_and_verbs.md) — Fold restating short sentences into subordinate clauses (overrides the 30-word rule); signed physical verbs are how the user judges human vs AI prose
 - [Regression Table Conventions](feedback_regression_table_conventions.md) — One regression design per panel; explicit FE/Controls indicator rows in every panel; DDD must control all double interactions (explicitly or via FE)
